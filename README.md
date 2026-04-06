@@ -1,16 +1,18 @@
-## Hi there 👋
+<h1 align="center">Hello, I'm Sadikshya Neupane 👋</h1>
 
-<!--
-**sadikshya2004/sadikshya2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+🌸 Aspiring Developer
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌼 About Me
+I'm a beginner developer who is learning programming step by step.  
+I enjoy exploring new tools and building small projects.
+
+- 🎓 CS Student
+- 🌱 Currently learning Web Development
+- 🤝 Always Open to learning and collaboration for new ideas.
+
+
+
